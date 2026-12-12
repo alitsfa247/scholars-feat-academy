@@ -1,0 +1,1815 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Scholar's Feat Academy | Empowering Students for Excellence</title>
+  <meta name="description" content="The Scholar's Feat Academy, Faisalabad — On-Campus Evening Physical Academic Coaching (Playgroup to F.Sc.), 6-Phase BISE Grand Revision & Test Session, IT & Computer Skills, Punjab Board Portal, and Live Online Enrichment Wing." />
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, Outfit (Nav), Amiri (Arabic Dua), Noto Nastaliq Urdu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Outfit:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind Brand Palette & Typography Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B1F44',
+              deep: '#07152E',
+              mid: '#102A54',
+              light: '#16376B',
+            },
+            royal: {
+              DEFAULT: '#1D4ED8',
+              hover: '#1E40AF',
+              soft: '#EFF6FF',
+            },
+            gold: {
+              DEFAULT: '#EAB308',
+              bright: '#F59E0B',
+              soft: '#FEFCE8',
+              dua: '#FDE68A',
+            },
+            surface: '#F8FAFC',
+            ink: '#1E293B',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            nav: ['"Outfit"', 'system-ui', 'sans-serif'],
+            arabic: ['"Amiri"', 'serif'],
+            urdu: ['"Noto Nastaliq Urdu"', '"Jameel Noori Nastaleeq"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      color: #1E293B;
+      background-color: #F8FAFC;
+      overflow-x: hidden;
+    }
+
+    h1, h2, .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .section-heading {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.1rem, 3.8vw, 3rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+    }
+
+    .arabic-dua {
+      font-family: 'Amiri', serif;
+      font-size: clamp(1.4rem, 2.6vw, 1.95rem);
+      line-height: 1.6;
+      color: #FDE68A;
+    }
+
+    .urdu-text {
+      font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+      line-height: 2.35;
+    }
+
+    /* Authoritative Institutional Hero Gradient */
+    .hero-gradient {
+      background-color: #0B1F44;
+      background-image:
+        radial-gradient(circle at 18% 20%, rgba(29, 78, 216, 0.36) 0%, transparent 48%),
+        radial-gradient(circle at 82% 80%, rgba(234, 179, 8, 0.14) 0%, transparent 46%),
+        linear-gradient(135deg, #07152E 0%, #0B1F44 52%, #133163 100%);
+    }
+
+    /* Subtle Academic Grid Overlay */
+    .academic-grid {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    /* Signature Centered Half-Overlapping Floating Card Icon Badge */
+    .overlap-badge {
+      position: absolute;
+      top: -26px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 52px;
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 14px;
+    }
+
+    /* Crisp Outfit Navigation Links with Dynamic Scroll-Spy Underline */
+    .nav-link {
+      font-family: 'Outfit', system-ui, sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+      position: relative;
+      padding-bottom: 6px;
+      color: #1E293B;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2.5px;
+      background-color: #EAB308;
+      border-radius: 9999px;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.25s ease;
+    }
+    .nav-link:hover {
+      color: #1D4ED8;
+    }
+    .nav-link.active {
+      color: #1D4ED8;
+      font-weight: 700;
+    }
+    .nav-link.active::after {
+      transform: scaleX(1);
+    }
+
+    /* Floating Action Buttons */
+    .fab-whatsapp {
+      position: fixed;
+      left: 22px;
+      bottom: 22px;
+      z-index: 60;
+    }
+    .fab-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 60;
+    }
+
+    @keyframes subtlePulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45); }
+      70% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+    }
+    .wa-pulse {
+      animation: subtlePulse 2.6s infinite;
+    }
+
+    /* Single-Row Desktop Punjab Boards Bar */
+    .boards-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (min-width: 1024px) {
+      .boards-bar {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-ink antialiased selection:bg-gold/30 selection:text-navy">
+
+  <!-- ======================================================================= -->
+  <!-- CLEAN STICKY INSTITUTIONAL HEADER                                       -->
+  <!-- ======================================================================= -->
+  <header id="siteHeader" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/90 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Left: Circular Logo + Academy Brand Title -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none shrink-0">
+          <div class="w-12 h-12 rounded-full bg-white border border-slate-200 shadow-sm flex items-center justify-center overflow-hidden shrink-0 group-hover:border-royal transition-colors">
+            <img
+              id="nav-logo-img"
+              src="logo.png"
+              alt="The Scholar's Feat Academy Logo"
+              class="w-11 h-11 object-contain"
+              onerror="handleAssetFallback(this, 'https://alitsfa247.github.io/scholars-feat-academy/logo.png', 'nav-logo-fallback')"
+            />
+            <svg id="nav-logo-fallback" class="hidden w-8 h-8" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M32 8L8 19L32 30L56 19L32 8Z" fill="#0B1F44"/>
+              <path d="M18 24V34C18 37.5 24.3 40 32 40C39.7 40 46 37.5 46 34V24L32 30.5L18 24Z" fill="#1D4ED8"/>
+              <path d="M52 21V33" stroke="#EAB308" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="52" cy="34" r="2.2" fill="#EAB308"/>
+              <path d="M12 44C18 41 26 42 32 46C38 42 46 41 52 44V54C46 51 38 52 32 56C26 52 18 51 12 54V44Z" fill="#0B1F44" stroke="#EAB308" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block font-display font-bold text-navy text-base sm:text-lg tracking-tight">
+              The Scholar's Feat Academy
+            </span>
+            <span class="block text-[11px] font-semibold text-royal tracking-wide">
+              Knowledge is Power &bull; Knowledge is Light
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation (Outfit Font + Dynamic IntersectionObserver Scroll-Spy) -->
+        <nav id="desktopNav" class="hidden xl:flex items-center gap-5" aria-label="Main Navigation">
+          <a href="#home" data-section="home" class="nav-link active">Home</a>
+          <a href="#why-us" data-section="why-us" class="nav-link">Why Us</a>
+          <a href="#programs" data-section="programs" class="nav-link">Programs</a>
+          <a href="#test-session" data-section="test-session" class="nav-link">Test Session</a>
+          <a href="#it-courses" data-section="it-courses" class="nav-link">IT &amp; Skills</a>
+          <a href="#punjab-board" data-section="punjab-board" class="nav-link">Punjab Board</a>
+          <a href="#online-wing" data-section="online-wing" class="nav-link">Online Wing</a>
+          <a href="#admissions" data-section="admissions" class="nav-link">Admissions</a>
+          <a href="#director" data-section="director" class="nav-link">Director</a>
+          <a href="#contact" data-section="contact" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Mobile Hamburger Button -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          class="xl:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-navy hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-royal"
+        >
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menuIconClose" class="hidden w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden xl:hidden bg-white border-t border-slate-200 shadow-lg">
+      <div class="px-4 py-4 grid grid-cols-2 gap-1.5 font-nav text-sm font-semibold">
+        <a href="#home" data-section="home" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">Home</a>
+        <a href="#why-us" data-section="why-us" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">Why Us</a>
+        <a href="#programs" data-section="programs" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">Programs</a>
+        <a href="#test-session" data-section="test-session" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">Test Session</a>
+        <a href="#it-courses" data-section="it-courses" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">IT &amp; Skills</a>
+        <a href="#punjab-board" data-section="punjab-board" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">Punjab Board</a>
+        <a href="#online-wing" data-section="online-wing" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">Online Wing</a>
+        <a href="#admissions" data-section="admissions" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">Admissions</a>
+        <a href="#director" data-section="director" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">Director</a>
+        <a href="#contact" data-section="contact" class="mobile-nav-link px-3.5 py-2.5 rounded-xl text-navy hover:bg-surface hover:text-royal">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================= -->
+  <!-- HERO SECTION (#home) — WITH SACRED ARABIC DUA ABOVE ACADEMY NAME        -->
+  <!-- ======================================================================= -->
+  <section id="home" class="relative hero-gradient text-white overflow-hidden">
+    <div class="absolute inset-0 academic-grid pointer-events-none"></div>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-24 sm:pt-24 sm:pb-28 text-center">
+      <!-- Sacred Arabic Quranic Dua for Knowledge -->
+      <div class="flex items-center justify-center gap-4 mb-5" dir="rtl" aria-label="Quranic Dua for Knowledge">
+        <span class="h-[1px] w-10 sm:w-16 bg-gradient-to-l from-gold-dua/70 to-transparent"></span>
+        <p id="hero-arabic-dua" class="arabic-dua font-bold tracking-normal">رَبِّ زِدْنِي عِلْمًا</p>
+        <span class="h-[1px] w-10 sm:w-16 bg-gradient-to-r from-gold-dua/70 to-transparent"></span>
+      </div>
+
+      <!-- Commanding Prestigious Title -->
+      <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-tight mb-4">
+        The Scholar's Feat Academy
+      </h1>
+
+      <!-- Gold Uppercase Motto -->
+      <p class="text-gold font-bold tracking-[0.22em] uppercase text-xs sm:text-sm mb-3">
+        KNOWLEDGE IS POWER &bull; KNOWLEDGE IS LIGHT
+      </p>
+
+      <!-- Italic Tagline -->
+      <p class="font-display italic text-sky-200 text-lg sm:text-xl font-semibold mb-7">
+        Empowering Students for Excellence
+      </p>
+
+      <!-- Elevated Institutional Intro Paragraph -->
+      <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto mb-10 font-normal">
+        Dedicated on-campus <strong class="text-white font-semibold">Evening Physical Academic Coaching</strong> from Playgroup to F.Sc. &mdash; uniting structured <strong class="text-white font-semibold">BISE Board Preparation</strong>, character building, and career mentorship with modern <strong class="text-white font-semibold">IT &amp; Computer Skills</strong> and our <strong class="text-white font-semibold">Live Online Enrichment Wing</strong>.
+      </p>
+
+      <!-- Three Clean Action Buttons -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+        <a
+          href="#admissions"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-bright text-navy font-nav font-bold text-sm sm:text-base px-7 py-3.5 rounded-xl shadow-lg shadow-gold/20 transition-all"
+        >
+          <span>Apply for Admission &rarr;</span>
+        </a>
+        <a
+          href="#punjab-board"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-transparent hover:bg-white/15 border border-white/60 text-white font-nav font-semibold text-sm sm:text-base px-7 py-3.5 rounded-xl transition-all"
+        >
+          <span>Punjab Board Portal</span>
+        </a>
+        <a
+          href="#programs"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-nav font-semibold text-sm sm:text-base px-7 py-3.5 rounded-xl backdrop-blur-sm transition-all"
+        >
+          <span>Explore Programs</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION 1: WHY CHOOSE US (#why-us)                                      -->
+  <!-- ======================================================================= -->
+  <section id="why-us" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-royal font-bold uppercase tracking-widest text-xs">Institutional Distinction</span>
+        <h2 class="section-heading text-navy mt-2 mb-3">
+          Why Choose The Scholar's Feat Academy?
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          A disciplined, concept-driven academic environment built for top board performance, ethical character, and lifelong readiness.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
+        <!-- KPI 1 -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-white shadow-md">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-4 leading-snug">Experienced &amp; Qualified Faculty</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-gold-bright font-bold mt-0.5">&bull;</span><span>Led by Ph.D. &amp; M.Phil. academic leadership</span></li>
+            <li class="flex items-start gap-2"><span class="text-gold-bright font-bold mt-0.5">&bull;</span><span>Dedicated subject specialists across Science, Tech, IT &amp; Humanities</span></li>
+            <li class="flex items-start gap-2"><span class="text-gold-bright font-bold mt-0.5">&bull;</span><span>Individualized mentorship &amp; personal guidance</span></li>
+          </ul>
+        </div>
+
+        <!-- KPI 2 -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-white shadow-md">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-4 leading-snug">Regular Tests &amp; Performance Monitoring</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Topic-wise, half-chapter &amp; chapter-wise structured evaluations</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Line-by-line marking with constructive feedback</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Regular WhatsApp test result updates to parents</span></li>
+          </ul>
+        </div>
+
+        <!-- KPI 3 -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-white shadow-md">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-4 leading-snug">Concept-Based &amp; Modern Teaching Methodology</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-gold-bright font-bold mt-0.5">&bull;</span><span>Deep conceptual clarity over rote memorization</span></li>
+            <li class="flex items-start gap-2"><span class="text-gold-bright font-bold mt-0.5">&bull;</span><span>Interactive questioning that sparks creativity &amp; independent thinking</span></li>
+            <li class="flex items-start gap-2"><span class="text-gold-bright font-bold mt-0.5">&bull;</span><span>Structured lecture notes &amp; past-paper mastery</span></li>
+          </ul>
+        </div>
+
+        <!-- KPI 4 -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-white shadow-md">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-4 leading-snug">Discipline, Character Building &amp; Confidence Development</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Moral values, integrity, maturity &amp; mutual respect</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Structured study routines &amp; communication skills</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Confidence development &amp; responsible citizenship</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION 2: OUR ACADEMIC PROGRAMS (#programs)                            -->
+  <!-- ======================================================================= -->
+  <section id="programs" class="py-20 sm:py-24 bg-surface border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-royal font-bold uppercase tracking-widest text-xs">EVENING PHYSICAL SESSION &bull; ON CAMPUS</span>
+        <h2 class="section-heading text-navy mt-2 mb-3">
+          Our Academic Programs
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Six structured on-campus evening wings guiding students from foundational learning to top BISE board distinctions and future career clarity.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-12">
+        <!-- 1. Primary & Middle -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-display text-2xl font-bold text-navy mb-4">Primary &amp; Middle</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 mb-6 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Playgroup to Grade 8 foundational literacy, numeracy, Science, Maths, English &amp; Urdu</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Early creativity, reading habits &amp; conceptual curiosity</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Strong discipline &amp; regular WhatsApp parent feedback</span></li>
+          </ul>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Playgroup – Grade 8 (Primary & Middle)', 'General (Playgroup – Grade 8)', 'Evening Physical Session (On-Campus)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy/5 hover:bg-navy text-navy hover:text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Inquire Now &rarr;
+          </button>
+        </div>
+
+        <!-- 2. Pre-9th -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-display text-2xl font-bold text-navy mb-4">Pre-9<sup>th</sup></h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 mb-6 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Smooth transition to secondary board subjects across Biology, Computer, Tech &amp; Arts</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Topic-wise &amp; half-chapter conceptual tests for stress-free board readiness</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Regular parent coordination &amp; test result sharing via WhatsApp</span></li>
+          </ul>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Pre-9th', 'Biology / Computer / Tech / Arts', 'Evening Physical Session (On-Campus)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy/5 hover:bg-navy text-navy hover:text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Inquire Now &rarr;
+          </button>
+        </div>
+
+        <!-- 3. 9th Class -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-display text-2xl font-bold text-navy mb-4">9<sup>th</sup> Class</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 mb-6 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>BISE Science &amp; Arts: Biology, Computer, Tech &amp; Arts streams</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Topic-wise, half-chapter &amp; chapter-wise tests with practical guidance</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>WhatsApp progress reports to parents &amp; board paper presentation training</span></li>
+          </ul>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('9th Class', 'Biology / Computer / Tech / Arts', 'Evening Physical Session (On-Campus)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy/5 hover:bg-navy text-navy hover:text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Inquire Now &rarr;
+          </button>
+        </div>
+
+        <!-- 4. 10th Class -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-display text-2xl font-bold text-navy mb-4">10<sup>th</sup> Class</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 mb-6 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Focused Matriculation coaching for Biology, Computer, Tech &amp; Arts</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Intensive topic-wise, half-chapter &amp; chapter-wise drills and past papers</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Direct WhatsApp parent coordination for distinction grades</span></li>
+          </ul>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('10th Class', 'Biology / Computer / Tech / Arts', 'Evening Physical Session (On-Campus)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy/5 hover:bg-navy text-navy hover:text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Inquire Now &rarr;
+          </button>
+        </div>
+
+        <!-- 5. ICS -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-display text-2xl font-bold text-navy mb-4">ICS</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 mb-6 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Physics, Statistics &amp; Economics combinations with strong programming &amp; analytical foundations</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Regular board-pattern topic-wise &amp; chapter-wise tests</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Dedicated future IT, university &amp; career guidance</span></li>
+          </ul>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('ICS (11th & 12th)', 'ICS (Physics / Stats / Eco)', 'Evening Physical Session (On-Campus)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy/5 hover:bg-navy text-navy hover:text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Inquire Now &rarr;
+          </button>
+        </div>
+
+        <!-- 6. F.Sc. -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-display text-2xl font-bold text-navy mb-4">F.Sc.</h3>
+          <ul class="space-y-2.5 text-sm text-slate-600 mb-6 flex-grow">
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Rigorous Pre-Medical &amp; Pre-Engineering conceptual lectures</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Topic-wise &amp; chapter-wise evaluations with WhatsApp parent updates</span></li>
+            <li class="flex items-start gap-2"><span class="text-royal font-bold mt-0.5">&bull;</span><span>Dedicated future career, university entry &amp; life-growth guidance</span></li>
+          </ul>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('F.Sc. (11th & 12th)', 'Pre-Medical', 'Evening Physical Session (On-Campus)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy/5 hover:bg-navy text-navy hover:text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Inquire Now &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION 3: COMPREHENSIVE GRAND REVISION & TEST SESSION (#test-session)  -->
+  <!-- ======================================================================= -->
+  <section id="test-session" class="py-20 sm:py-24 bg-navy text-white relative overflow-hidden">
+    <div class="absolute inset-0 academic-grid pointer-events-none"></div>
+    <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block bg-gold/15 border border-gold/40 text-gold font-bold uppercase tracking-widest text-xs px-4 py-1.5 rounded-full mb-4">
+          BISE BOARD EXAMINATION MASTERY
+        </span>
+        <h2 class="section-heading text-white mb-4">
+          Comprehensive Grand Revision &amp; Test Session
+        </h2>
+        <p class="text-slate-300 text-base sm:text-lg">
+          An executive 6-phase progressive testing framework engineered to build unshakeable board exam command for 9<sup>th</sup>, 10<sup>th</sup>, ICS &amp; F.Sc. candidates.
+        </p>
+      </div>
+
+      <!-- Part 1: 6-Phase Progressive Test Series Roadmap -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4 mb-16">
+        <div class="bg-white/10 border border-gold/30 rounded-2xl p-4 backdrop-blur-sm flex flex-col">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-gold mb-1">Phase 01</span>
+          <h3 class="font-bold text-white text-sm sm:text-base mb-1.5">Chapter-Wise Tests</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">Complete conceptual mastery of every chapter.</p>
+        </div>
+        <div class="bg-white/10 border border-gold/30 rounded-2xl p-4 backdrop-blur-sm flex flex-col">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-gold mb-1">Phase 02</span>
+          <h3 class="font-bold text-white text-sm sm:text-base mb-1.5">Quarter-Book Tests</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">3 structured progressive rounds.</p>
+        </div>
+        <div class="bg-white/10 border border-gold/30 rounded-2xl p-4 backdrop-blur-sm flex flex-col">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-gold mb-1">Phase 03</span>
+          <h3 class="font-bold text-white text-sm sm:text-base mb-1.5">Half-Book Tests</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">2 comprehensive rounds: Half-Book I &amp; II.</p>
+        </div>
+        <div class="bg-white/10 border border-gold/30 rounded-2xl p-4 backdrop-blur-sm flex flex-col">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-gold mb-1">Phase 04</span>
+          <h3 class="font-bold text-white text-sm sm:text-base mb-1.5">Full-Book Short</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">Complete book MCQs &amp; Short Questions drill.</p>
+        </div>
+        <div class="bg-white/10 border border-gold/30 rounded-2xl p-4 backdrop-blur-sm flex flex-col">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-gold mb-1">Phase 05</span>
+          <h3 class="font-bold text-white text-sm sm:text-base mb-1.5">Full-Book Tests</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">Full-length authentic board examination papers.</p>
+        </div>
+        <div class="bg-gold/20 border border-gold rounded-2xl p-4 backdrop-blur-sm flex flex-col">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-gold mb-1">Phase 06</span>
+          <h3 class="font-bold text-white text-sm sm:text-base mb-1.5">Full-Book Revised</h3>
+          <p class="text-xs text-slate-100 leading-relaxed">Final grand polish ahead of BISE exams.</p>
+        </div>
+      </div>
+
+      <!-- Part 2: 4 Dark-Glass KPI Cards with Centered Half-Overlapping Gold Icons -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12 mb-12">
+        <div class="relative mt-4 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl pt-11 pb-6 px-6 text-center">
+          <div class="overlap-badge bg-gold text-navy ring-4 ring-navy shadow-lg">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-white text-base sm:text-lg mb-2">6-Phase Progressive Test Series</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Structured progression from Chapter-Wise and Quarter-Book through Half-Book, Full-Book Short, Full-Book &amp; Final Grand Revision.
+          </p>
+        </div>
+
+        <div class="relative mt-4 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl pt-11 pb-6 px-6 text-center">
+          <div class="overlap-badge bg-gold text-navy ring-4 ring-navy shadow-lg">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-white text-base sm:text-lg mb-2">100% Authentic BISE Board Protocol</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Paper formatting, marking rubrics, strict invigilation, formal conducting &amp; transparent result cards on exact board standards.
+          </p>
+        </div>
+
+        <div class="relative mt-4 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl pt-11 pb-6 px-6 text-center">
+          <div class="overlap-badge bg-gold text-navy ring-4 ring-navy shadow-lg">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-white text-base sm:text-lg mb-2">Line-by-Line Checking &amp; Individual Mistake Diagnosis</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Careful evaluation followed by one-on-one mistake discussion with each student &amp; WhatsApp updates to parents.
+          </p>
+        </div>
+
+        <div class="relative mt-4 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl pt-11 pb-6 px-6 text-center">
+          <div class="overlap-badge bg-gold text-navy ring-4 ring-navy shadow-lg">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-white text-base sm:text-lg mb-2">Rapid Syllabus Revision &amp; Time-Management Coaching</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Smart revision strategies, board paper presentation standards &amp; timed exam execution.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <button
+          type="button"
+          onclick="selectProgramAndScroll('Comprehensive Test Session', 'Biology / Computer / Tech / Arts', 'Evening Physical Session (On-Campus)')"
+          class="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-bright text-navy font-nav font-bold text-sm sm:text-base px-8 py-4 rounded-xl shadow-lg shadow-gold/25 transition-all cursor-pointer"
+        >
+          <span>Register for Test Session &rarr;</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION 4: IT, COMPUTER SKILLS & E-COMMERCE WING (#it-courses)          -->
+  <!-- ======================================================================= -->
+  <section id="it-courses" class="py-20 sm:py-24 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-royal font-bold uppercase tracking-widest text-xs">CAREER-READY DIGITAL SKILLS</span>
+        <h2 class="section-heading text-navy mt-2 mb-3">
+          IT, Computer Skills &amp; E-Commerce Wing
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Practical, modern technology, programming, design, and e-commerce training preparing learners for high-demand digital careers.
+        </p>
+      </div>
+
+      <!-- Flexible Learning Mode Banner -->
+      <div class="max-w-4xl mx-auto mb-16 bg-royal-soft border border-royal/25 border-l-4 border-l-royal rounded-2xl p-4 sm:p-5 flex items-start gap-3.5 shadow-sm">
+        <div class="w-9 h-9 rounded-xl bg-royal text-white flex items-center justify-center shrink-0 mt-0.5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <p id="itModeNoticeText" class="text-sm text-slate-700 leading-relaxed">
+          <strong class="text-navy">Flexible Learning Mode (Online &amp; On-Campus):</strong> Inquire via WhatsApp or the form below so our academic desk can advise the most feasible schedule (Live Online or On-Campus Physical batch) based on enrollment and convenience.
+        </p>
+      </div>
+
+      <!-- 6 IT Course Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-12">
+        <!-- IT 1 -->
+        <div class="relative mt-4 bg-surface border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-white shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-2.5">Office Automation &amp; Management</h3>
+          <p class="text-center text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+            MS Word, Excel, PowerPoint, official documentation &amp; everyday workplace productivity.
+          </p>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Office Automation & Management', 'IT & Skill Track', 'Inquire Feasibility (Online / Physical for IT Courses)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy hover:bg-royal text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Check Feasibility / Inquire &rarr;
+          </button>
+        </div>
+
+        <!-- IT 2 -->
+        <div class="relative mt-4 bg-surface border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-white shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-2.5">Python Programming &amp; Data Science</h3>
+          <p class="text-center text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+            Python coding fundamentals, data analysis, visualization &amp; real-world datasets.
+          </p>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Python Programming & Data Science', 'IT & Skill Track', 'Inquire Feasibility (Online / Physical for IT Courses)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy hover:bg-royal text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Check Feasibility / Inquire &rarr;
+          </button>
+        </div>
+
+        <!-- IT 3 -->
+        <div class="relative mt-4 bg-surface border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-white shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-2.5">Artificial Intelligence &amp; Machine Learning</h3>
+          <p class="text-center text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+            AI workflows, practical ML foundations, smart tools &amp; applied problem-solving.
+          </p>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Artificial Intelligence & Machine Learning', 'IT & Skill Track', 'Inquire Feasibility (Online / Physical for IT Courses)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy hover:bg-royal text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Check Feasibility / Inquire &rarr;
+          </button>
+        </div>
+
+        <!-- IT 4 -->
+        <div class="relative mt-4 bg-surface border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-white shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-2.5">Web Development</h3>
+          <p class="text-center text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+            Full Stack / Frontend / Backend &mdash; HTML, CSS, JavaScript &amp; modern frameworks.
+          </p>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Web Development (Full Stack / Frontend / Backend)', 'IT & Skill Track', 'Inquire Feasibility (Online / Physical for IT Courses)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy hover:bg-royal text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Check Feasibility / Inquire &rarr;
+          </button>
+        </div>
+
+        <!-- IT 5 -->
+        <div class="relative mt-4 bg-surface border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-white shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-2.5">Graphic Designing &amp; UI/UX Design</h3>
+          <p class="text-center text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+            Visual branding, social media graphics, modern UI/UX &amp; AI-assisted design.
+          </p>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Graphic Designing & UI/UX Design', 'IT & Skill Track', 'Inquire Feasibility (Online / Physical for IT Courses)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy hover:bg-royal text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Check Feasibility / Inquire &rarr;
+          </button>
+        </div>
+
+        <!-- IT 6 -->
+        <div class="relative mt-4 bg-surface border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-white shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-center font-bold text-navy text-lg mb-2.5">E-Commerce, Digital Marketing &amp; SEO</h3>
+          <p class="text-center text-sm text-slate-600 leading-relaxed mb-5 flex-grow">
+            Amazon Virtual Assistant, E-Commerce store operations, SEO, social media marketing &amp; freelancing skills.
+          </p>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('E-Commerce, Digital Marketing & SEO', 'IT & Skill Track', 'Inquire Feasibility (Online / Physical for IT Courses)')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy hover:bg-royal text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Check Feasibility / Inquire &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION 5: PUNJAB BOARD PORTAL (#punjab-board)                          -->
+  <!-- ======================================================================= -->
+  <section id="punjab-board" class="py-20 sm:py-24 bg-surface border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-royal font-bold uppercase tracking-widest text-xs">BISE FAISALABAD &amp; PUNJAB BOARDS RESOURCE HUB</span>
+        <h2 class="section-heading text-navy mt-2 mb-3">
+          Punjab Board Portal
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Direct access to official BISE portals, PECTAA syllabus &amp; pairing schemes, OMR bubble-sheet standards, and timely board announcements.
+        </p>
+      </div>
+
+      <!-- 4 Resource Cards with Centered Half-Overlapping Icons -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12 mb-12">
+        <!-- Resource 1 -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-5 shadow-sm hover:shadow-xl transition-all flex flex-col text-center">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-base sm:text-lg mb-2">Date Sheets &amp; Schedules</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mb-5 flex-grow">Official 9<sup>th</sup>, 10<sup>th</sup>, 11<sup>th</sup> &amp; 12<sup>th</sup> annual examination schedules from BISE Faisalabad.</p>
+          <a href="https://www.bisefsd.edu.pk/" target="_blank" rel="noopener noreferrer" class="py-2.5 px-4 rounded-xl bg-surface border border-slate-200 hover:bg-royal hover:text-white hover:border-royal text-navy font-nav font-semibold text-xs sm:text-sm transition-colors">
+            Check BISE FSD &rarr;
+          </a>
+        </div>
+
+        <!-- Resource 2: PECTAA -->
+        <div class="relative mt-4 bg-white border border-royal/40 hover:border-royal rounded-2xl pt-11 pb-6 px-5 shadow-sm hover:shadow-xl transition-all flex flex-col text-center">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-base sm:text-lg mb-2">Syllabus &amp; Pairing Schemes</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mb-5 flex-grow">Official PECTAA Punjab syllabus, textbooks, SLO pairing schemes &amp; model papers.</p>
+          <a href="https://pectaa.punjab.gov.pk/" target="_blank" rel="noopener noreferrer" class="py-2.5 px-4 rounded-xl bg-royal hover:bg-royal-hover text-white font-nav font-semibold text-xs sm:text-sm transition-colors">
+            Open PECTAA &rarr;
+          </a>
+        </div>
+
+        <!-- Resource 3 -->
+        <div class="relative mt-4 bg-white border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-5 shadow-sm hover:shadow-xl transition-all flex flex-col text-center">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-base sm:text-lg mb-2">Roll Number Slips &amp; Results</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mb-5 flex-grow">Instant online portal access for candidate roll number slips and official BISE results.</p>
+          <a href="https://result.bisefsd.edu.pk/" target="_blank" rel="noopener noreferrer" class="py-2.5 px-4 rounded-xl bg-surface border border-slate-200 hover:bg-royal hover:text-white hover:border-royal text-navy font-nav font-semibold text-xs sm:text-sm transition-colors">
+            Open Results &rarr;
+          </a>
+        </div>
+
+        <!-- Resource 4 -->
+        <div class="relative mt-4 bg-white border border-gold/60 hover:border-gold rounded-2xl pt-11 pb-6 px-5 shadow-sm hover:shadow-xl transition-all flex flex-col text-center">
+          <div class="overlap-badge bg-gold text-navy ring-4 ring-surface shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-base sm:text-lg mb-2">OMR Bubble Sheet &amp; Standards</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mb-5 flex-grow">Official BISE OMR bubble-sheet shading instructions &amp; board answer-book presentation rules.</p>
+          <button
+            type="button"
+            onclick="openOmrModal()"
+            class="py-2.5 px-4 rounded-xl bg-gold hover:bg-gold-bright text-navy font-nav font-bold text-xs sm:text-sm transition-colors cursor-pointer"
+          >
+            Open Guidelines &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- Editable Latest Announcements Card -->
+      <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden mb-10">
+        <div class="bg-surface px-6 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+            <h3 class="font-display font-bold text-navy text-lg sm:text-xl">Latest Punjab Board &amp; Exam Announcements</h3>
+          </div>
+          <span class="text-[11px] font-bold uppercase tracking-wider bg-royal-soft text-royal px-3 py-1 rounded-full">
+            Updated by Academic Desk
+          </span>
+        </div>
+        <div id="boardAnnouncementsList" class="divide-y divide-slate-100">
+          <!-- Populated from SITE_CONFIG -->
+        </div>
+      </div>
+
+      <!-- OFFICIAL PUNJAB BOARDS QUICK ACCESS — ALL 9 ON ONE SINGLE HORIZONTAL ROW ON DESKTOP -->
+      <div class="bg-navy rounded-2xl p-5 sm:p-6 shadow-md">
+        <div class="text-gold font-bold uppercase tracking-widest text-[11px] mb-3.5">
+          OFFICIAL PUNJAB BOARDS QUICK ACCESS
+        </div>
+        <div class="boards-bar">
+          <a href="https://www.bisefsd.edu.pk/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap text-center px-3 py-2 rounded-lg bg-gold hover:bg-gold-bright text-navy font-nav font-bold text-xs transition-colors">
+            &#9733; BISE Faisalabad
+          </a>
+          <a href="https://www.biselahore.com/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap text-center px-2.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-nav font-semibold text-xs transition-colors">
+            BISE Lahore
+          </a>
+          <a href="https://www.bisegrw.edu.pk/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap text-center px-2.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-nav font-semibold text-xs transition-colors">
+            BISE Gujranwala
+          </a>
+          <a href="https://web.bisemultan.edu.pk/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap text-center px-2.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-nav font-semibold text-xs transition-colors">
+            BISE Multan
+          </a>
+          <a href="https://biserawalpindi.edu.pk/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap text-center px-2.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-nav font-semibold text-xs transition-colors">
+            BISE Rawalpindi
+          </a>
+          <a href="https://www.bisesargodha.edu.pk/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap text-center px-2.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-nav font-semibold text-xs transition-colors">
+            BISE Sargodha
+          </a>
+          <a href="https://bisesahiwal.edu.pk/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap text-center px-2.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-nav font-semibold text-xs transition-colors">
+            BISE Sahiwal
+          </a>
+          <a href="https://bisebwp.edu.pk/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap text-center px-2.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-nav font-semibold text-xs transition-colors">
+            BISE Bahawalpur
+          </a>
+          <a href="https://www.bisedgkhan.edu.pk/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap text-center px-2.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-nav font-semibold text-xs transition-colors">
+            BISE D.G. Khan
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION 6: ONLINE ENRICHMENT WING (#online-wing)                        -->
+  <!-- ======================================================================= -->
+  <section id="online-wing" class="py-20 sm:py-24 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-royal font-bold uppercase tracking-widest text-xs">LIVE INTERACTIVE ONLINE SESSIONS</span>
+        <h2 class="section-heading text-navy mt-2 mb-3">
+          Online Enrichment Wing
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Distinct from our on-campus evening academics, our Live Online Wing nurtures spiritual fluency, ethical character, and confident communication from anywhere.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-x-7 gap-y-12">
+        <!-- Online 1 -->
+        <div class="relative mt-4 bg-surface border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col text-center">
+          <div class="overlap-badge bg-emerald-700 text-white ring-4 ring-white shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-navy text-xl mb-3">Holy Quran Education</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">
+            Nazra, Tajweed, and meaningful understanding of the Holy Quran in a respectful, structured live online environment.
+          </p>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Holy Quran Education', 'Online Enrichment', 'Live Online Session')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy/5 hover:bg-royal text-navy hover:text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Enroll Online &rarr;
+          </button>
+        </div>
+
+        <!-- Online 2 -->
+        <div class="relative mt-4 bg-surface border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col text-center">
+          <div class="overlap-badge bg-navy text-gold ring-4 ring-white shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-navy text-xl mb-3">Character Building &amp; Islamic Ethics</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">
+            Practical Akhlaq, Adab, empathy, and positive moral values cultivating responsible, compassionate individuals.
+          </p>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Character Building & Islamic Ethics', 'Online Enrichment', 'Live Online Session')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy/5 hover:bg-royal text-navy hover:text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Enroll Online &rarr;
+          </button>
+        </div>
+
+        <!-- Online 3 -->
+        <div class="relative mt-4 bg-surface border border-slate-200 hover:border-royal/40 rounded-2xl pt-11 pb-6 px-6 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col text-center">
+          <div class="overlap-badge bg-royal text-white ring-4 ring-white shadow-md">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
+            </svg>
+          </div>
+          <h3 class="font-bold text-navy text-xl mb-3">Communication &amp; Confidence Skills</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">
+            Spoken English, structured presentation skills, active listening, and critical thinking for lasting confidence.
+          </p>
+          <button
+            type="button"
+            onclick="selectProgramAndScroll('Communication & Confidence Skills', 'Online Enrichment', 'Live Online Session')"
+            class="w-full py-2.5 px-4 rounded-xl bg-navy/5 hover:bg-royal text-navy hover:text-white font-nav font-semibold text-sm transition-colors cursor-pointer"
+          >
+            Enroll Online &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION 7: ADMISSIONS & INQUIRY FORM (#admissions) — BEFORE DIRECTOR    -->
+  <!-- ======================================================================= -->
+  <section id="admissions" class="py-20 sm:py-24 bg-surface border-t border-slate-200/80">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-royal font-bold uppercase tracking-widest text-xs">Admissions &amp; Course Enrollment</span>
+        <h2 class="section-heading text-navy mt-2 mb-3">
+          Admissions &amp; Inquiry Form
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto">
+          Submit your details below to connect directly with our official WhatsApp admission desk for immediate guidance.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-lg p-6 sm:p-10">
+        <form id="admissionForm" class="space-y-6">
+          <!-- Student Name & Parent Phone -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="studentName" class="block text-sm font-bold text-navy mb-2">Student Name <span class="text-red-600">*</span></label>
+              <input
+                type="text"
+                id="studentName"
+                required
+                placeholder="e.g., Ayesha Khan"
+                class="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:bg-white focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition text-sm"
+              />
+            </div>
+
+            <div>
+              <label for="parentPhone" class="block text-sm font-bold text-navy mb-2">Parent / Guardian Phone <span class="text-red-600">*</span></label>
+              <input
+                type="tel"
+                id="parentPhone"
+                required
+                placeholder="e.g., 0300-1234567"
+                class="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:bg-white focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition text-sm"
+              />
+            </div>
+          </div>
+
+          <!-- Program / Class / Course & Stream / Track -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="programSelect" class="block text-sm font-bold text-navy mb-2">Program / Class / Course <span class="text-red-600">*</span></label>
+              <select
+                id="programSelect"
+                required
+                class="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:bg-white focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition text-sm"
+              >
+                <optgroup label="Academic Classes (Playgroup – F.Sc.) & Test Session">
+                  <option value="Playgroup – Grade 8 (Primary & Middle)">Playgroup – Grade 8 (Primary &amp; Middle)</option>
+                  <option value="Pre-9th">Pre-9th</option>
+                  <option value="9th Class" selected>9th Class</option>
+                  <option value="10th Class">10th Class</option>
+                  <option value="ICS (11th & 12th)">ICS (11th &amp; 12th)</option>
+                  <option value="F.Sc. (11th & 12th)">F.Sc. (11th &amp; 12th)</option>
+                  <option value="Comprehensive Test Session">Comprehensive Grand Revision &amp; Test Session</option>
+                </optgroup>
+                <optgroup label="IT, Computer Skills & E-Commerce Courses">
+                  <option value="Office Automation & Management">Office Automation &amp; Management</option>
+                  <option value="Python Programming & Data Science">Python Programming &amp; Data Science</option>
+                  <option value="Artificial Intelligence & Machine Learning">Artificial Intelligence &amp; Machine Learning</option>
+                  <option value="Web Development (Full Stack / Frontend / Backend)">Web Development (Full Stack / Frontend / Backend)</option>
+                  <option value="Graphic Designing & UI/UX Design">Graphic Designing &amp; UI/UX Design</option>
+                  <option value="E-Commerce, Digital Marketing & SEO">E-Commerce, Digital Marketing &amp; SEO</option>
+                </optgroup>
+                <optgroup label="Online Enrichment Wing">
+                  <option value="Holy Quran Education">Holy Quran Education</option>
+                  <option value="Character Building & Islamic Ethics">Character Building &amp; Islamic Ethics</option>
+                  <option value="Communication & Confidence Skills">Communication &amp; Confidence Skills</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div>
+              <label for="streamSelect" class="block text-sm font-bold text-navy mb-2">Stream / Track</label>
+              <select
+                id="streamSelect"
+                class="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:bg-white focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition text-sm"
+              >
+                <option value="Biology / Computer / Tech / Arts" selected>Biology / Computer / Tech / Arts</option>
+                <option value="Pre-Medical">Pre-Medical</option>
+                <option value="Pre-Engineering">Pre-Engineering</option>
+                <option value="ICS (Physics / Stats / Eco)">ICS (Physics / Stats / Eco)</option>
+                <option value="General (Playgroup – Grade 8)">General (Playgroup – Grade 8)</option>
+                <option value="IT & Skill Track">IT &amp; Skill Track</option>
+                <option value="Online Enrichment">Online Enrichment</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Preferred Mode Radio Buttons -->
+          <div>
+            <span class="block text-sm font-bold text-navy mb-2.5">Preferred Mode <span class="text-red-600">*</span></span>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+              <label class="mode-pill flex items-start gap-2.5 p-3.5 rounded-xl border-2 border-royal bg-royal-soft/60 cursor-pointer transition">
+                <input type="radio" name="preferredMode" value="Evening Physical Session (On-Campus)" checked onchange="highlightModePill()" class="mt-1 text-royal focus:ring-royal" />
+                <span class="text-xs sm:text-sm font-semibold text-navy">Evening Physical Session (On-Campus)</span>
+              </label>
+
+              <label class="mode-pill flex items-start gap-2.5 p-3.5 rounded-xl border-2 border-slate-200 bg-surface cursor-pointer hover:border-royal/50 transition">
+                <input type="radio" name="preferredMode" value="Live Online Session" onchange="highlightModePill()" class="mt-1 text-royal focus:ring-royal" />
+                <span class="text-xs sm:text-sm font-semibold text-navy">Live Online Session</span>
+              </label>
+
+              <label class="mode-pill flex items-start gap-2.5 p-3.5 rounded-xl border-2 border-slate-200 bg-surface cursor-pointer hover:border-royal/50 transition">
+                <input type="radio" name="preferredMode" value="Inquire Feasibility (Online / Physical for IT Courses)" onchange="highlightModePill()" class="mt-1 text-royal focus:ring-royal" />
+                <span class="text-xs sm:text-sm font-semibold text-navy">Inquire Feasibility (Online / Physical for IT Courses)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Optional Message -->
+          <div>
+            <label for="optionalMsg" class="block text-sm font-bold text-navy mb-2">Optional Message / Questions</label>
+            <textarea
+              id="optionalMsg"
+              rows="3"
+              placeholder="Any specific questions regarding subjects, timings, mode feasibility, or fee structure..."
+              class="w-full px-4 py-3 rounded-xl bg-surface border border-slate-300 focus:bg-white focus:border-royal focus:ring-2 focus:ring-royal/20 outline-none transition text-sm"
+            ></textarea>
+          </div>
+
+          <!-- WhatsApp Submit Button -->
+          <button
+            type="submit"
+            class="w-full inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-nav font-bold text-sm sm:text-base py-4 px-6 rounded-xl shadow-md hover:shadow-lg transition-all cursor-pointer"
+          >
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.01c0 1.76.46 3.48 1.33 4.99L2 22l5.15-1.35c1.46.8 3.11 1.22 4.88 1.22 5.52 0 10.01-4.49 10.01-10.01C22.04 6.49 17.55 2 12.031 2zm5.82 14.13c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.05-4.41-5.2-4.61-.15-.2-1.24-1.65-1.24-3.15 0-1.5.78-2.24 1.06-2.54.28-.3.61-.38.81-.38.2 0 .41.01.59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.46.54-.15.15-.31.31-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.08.13.08.73-.17 1.43z"/>
+            </svg>
+            <span>Send Inquiry via WhatsApp</span>
+          </button>
+        </form>
+
+        <!-- Inline Confirmation Box -->
+        <div id="formConfirmation" class="hidden mt-6 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm flex items-start gap-3">
+          <svg class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+          <div>
+            <p class="font-bold">Thank you for your inquiry!</p>
+            <p class="mt-0.5">Your structured inquiry is ready on WhatsApp. If it did not open automatically, <a id="manualWhatsAppLink" href="https://wa.me/923056480247" target="_blank" rel="noopener noreferrer" class="underline font-bold text-emerald-700">click here to send your message</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION 8: DIRECTOR'S MESSAGE (#director) — RIGHT BEFORE CONTACT        -->
+  <!-- ======================================================================= -->
+  <section id="director" class="py-20 sm:py-24 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-surface border border-slate-200 rounded-3xl overflow-hidden shadow-md">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <!-- Left: Deep Navy Leadership Panel -->
+          <div class="lg:col-span-5 bg-navy text-white p-8 sm:p-12 flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute -bottom-20 -right-20 w-64 h-64 rounded-full bg-royal/30 blur-3xl pointer-events-none"></div>
+            <div>
+              <span class="inline-block text-gold font-bold uppercase tracking-widest text-xs mb-3">
+                LEADERSHIP &amp; EDUCATIONAL VISION
+              </span>
+              <h2 class="section-heading text-white mb-4">
+                Director's Message
+              </h2>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Shaping character, nurturing humanity, and preparing principled individuals for academic distinction and life.
+              </p>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-white/15">
+              <div id="dir-left-name" class="font-display text-xl font-bold text-white">Engr. Hafiz Muhammad Ali</div>
+              <div id="dir-left-cred" class="text-gold text-sm font-semibold mt-0.5">Lecturer, Ph.D. (UAF)</div>
+              <div id="dir-left-title" class="text-slate-300 text-xs mt-1">Director, The Scholar's Feat Academy</div>
+            </div>
+          </div>
+
+          <!-- Right: Crisp White Message Panel with Updated Royal Blue Signature -->
+          <div class="lg:col-span-7 bg-white p-8 sm:p-12">
+            <blockquote id="dir-quote" class="font-display italic text-navy text-lg sm:text-xl font-bold leading-relaxed border-l-4 border-gold pl-4 mb-6">
+              “Education is not merely the pursuit of academic distinction; it is the noble endeavor of shaping character, nurturing humanity, and preparing principled individuals for life.”
+            </blockquote>
+
+            <p id="dir-p1" class="text-slate-700 text-sm sm:text-base leading-relaxed mb-4">
+              At The Scholar’s Feat Academy, we firmly believe that true education transcends textbooks, grades, and examinations. Through structured mentorship and a disciplined learning environment, we strive to cultivate independent thinkers grounded in strong moral values, integrity, creativity, maturity, humility, and mutual respect.
+            </p>
+            <p id="dir-p2" class="text-slate-700 text-sm sm:text-base leading-relaxed mb-7">
+              Our enduring vision is to nurture not only academically accomplished scholars, but also compassionate, responsible, and positive human beings who contribute meaningfully to their families, communities, and society at large.
+            </p>
+
+            <!-- Allama Iqbal Urdu Couplet -->
+            <div class="bg-gold-soft border-r-4 border-l-4 border-gold rounded-2xl p-6 mb-8 text-center" dir="rtl">
+              <p class="urdu-text text-xl sm:text-2xl font-bold text-navy">
+                <span id="dir-iqbal-1">ہیں لوگ وہی جہاں میں اچھے</span><br />
+                <span id="dir-iqbal-2">آتے ہیں جو کام دوسروں کے</span>
+              </p>
+              <p id="dir-iqbal-credit" class="urdu-text text-sm font-semibold text-royal mt-1">
+                — علامہ اقبالؔ
+              </p>
+            </div>
+
+            <!-- Updated Handwritten Royal Blue Signature Block -->
+            <div class="pt-4 border-t border-slate-200">
+              <div class="mb-1.5">
+                <img
+                  id="director-sig-img"
+                  src="signature-blue.png?v=3"
+                  alt="Hafiz M. Ali Signature"
+                  style="height: 78px; width: auto; max-width: 260px; object-fit: contain; display: block; margin-bottom: 6px;"
+                  onerror="handleAssetFallback(this, 'https://alitsfa247.github.io/scholars-feat-academy/signature-blue.png?v=3', 'sig-fallback')"
+                />
+                <div id="sig-fallback" class="hidden font-display italic font-bold text-3xl text-royal tracking-wide py-1">
+                  Hafiz M. Ali
+                </div>
+              </div>
+              <div id="dir-right-name" class="font-display font-bold text-navy text-lg">Engr. Hafiz Muhammad Ali</div>
+              <div id="dir-right-cred" class="text-sm text-royal font-semibold">Lecturer, Ph.D. (UAF)</div>
+              <div id="dir-right-title" class="text-xs text-slate-500">Director, The Scholar's Feat Academy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- SECTION 9: CONTACT & CAMPUS LOCATION (#contact) — LAST SECTION          -->
+  <!-- ======================================================================= -->
+  <section id="contact" class="py-20 sm:py-24 bg-surface border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-royal font-bold uppercase tracking-widest text-xs">Visit or Connect</span>
+        <h2 class="section-heading text-navy mt-2 mb-3">
+          Contact &amp; Campus Location
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Reach our academic desk directly or visit our campus in Faisalabad.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left: Contact Details, Urdu & English Address, Official Social Channels -->
+        <div class="lg:col-span-6 bg-white border border-slate-200 rounded-3xl p-7 sm:p-9 shadow-sm flex flex-col justify-between">
+          <div class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-surface border border-slate-200 rounded-2xl p-4">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Mobile / WhatsApp</span>
+                <a href="tel:+923056480247" class="block text-navy font-bold text-base sm:text-lg mt-1 hover:text-royal">+92 305 6480247</a>
+                <a href="https://wa.me/923056480247" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-semibold text-emerald-600 hover:underline mt-1">
+                  Open WhatsApp Chat &rarr;
+                </a>
+              </div>
+
+              <div class="bg-surface border border-slate-200 rounded-2xl p-4">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-royal">Office PTCL</span>
+                <a href="tel:+92415218506" class="block text-navy font-bold text-base sm:text-lg mt-1 hover:text-royal">+92 41 5218506</a>
+                <span class="inline-block text-xs text-slate-500 mt-1">Official Academic Desk</span>
+              </div>
+            </div>
+
+            <!-- Official Website Row -->
+            <div class="bg-surface border border-slate-200 rounded-2xl px-4 py-3 flex items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-navy">Official Website</span>
+              <a href="https://alitsfa247.github.io/scholars-feat-academy/" target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm font-semibold text-royal hover:underline truncate">
+                alitsfa247.github.io/scholars-feat-academy
+              </a>
+            </div>
+
+            <!-- Prominent Urdu & English Campus Address -->
+            <div class="bg-navy text-white rounded-2xl p-6">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">Campus Address</span>
+                <span class="urdu-text text-xs text-sky-200" dir="rtl">پتہ کیمپس</span>
+              </div>
+              <p class="urdu-text text-xl sm:text-2xl font-semibold text-white text-right mb-3" dir="rtl">
+                گلی نمبر 9، ریڈیکس روڈ، نثار کالونی، نزد ڈیرہ باری خان، فیصل آباد
+              </p>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-white/15 pt-3">
+                Street No. 9, Nisar Colony, Redex Road, Near Dera Bari Khan, Ghousia Sweets &amp; Bakers, Faisalabad
+              </p>
+              <div class="mt-5">
+                <a
+                  href="https://maps.app.goo.gl/voXeBiDjJBAKKcin9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 bg-gold hover:bg-gold-bright text-navy font-nav font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow transition"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                  <span>Open in Google Maps</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Official Social Media Links Row (GitHub PNG Icons with Multi-Level Fallback) -->
+          <div class="mt-8 pt-6 border-t border-slate-200">
+            <h3 class="text-xs font-bold text-navy uppercase tracking-wider mb-4">Official Social Channels</h3>
+            <div class="flex flex-wrap items-center gap-3">
+              <!-- WhatsApp -->
+              <a href="https://wa.me/923056480247" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="w-11 h-11 rounded-full overflow-hidden flex items-center justify-center bg-[#25D366] text-white shadow-sm hover:scale-105 transition">
+                <img src="icon-wa.png" alt="WhatsApp" class="w-11 h-11 object-cover" onerror="handleAssetFallback(this, 'https://alitsfa247.github.io/scholars-feat-academy/icon-wa.png', 'svg-wa')" />
+                <svg id="svg-wa" class="hidden w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.01c0 1.76.46 3.48 1.33 4.99L2 22l5.15-1.35c1.46.8 3.11 1.22 4.88 1.22 5.52 0 10.01-4.49 10.01-10.01C22.04 6.49 17.55 2 12.031 2z"/></svg>
+              </a>
+              <!-- Facebook -->
+              <a href="https://www.facebook.com/scholarsfeatacademy/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="w-11 h-11 rounded-full overflow-hidden flex items-center justify-center bg-[#1877F2] text-white shadow-sm hover:scale-105 transition">
+                <img src="icon-fb.png" alt="Facebook" class="w-11 h-11 object-cover" onerror="handleAssetFallback(this, 'https://alitsfa247.github.io/scholars-feat-academy/icon-fb.png', 'svg-fb')" />
+                <svg id="svg-fb" class="hidden w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+              </a>
+              <!-- Instagram -->
+              <a href="https://www.instagram.com/scholarsfeatacademy/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="w-11 h-11 rounded-full overflow-hidden flex items-center justify-center bg-pink-600 text-white shadow-sm hover:scale-105 transition">
+                <img src="icon-ig.png" alt="Instagram" class="w-11 h-11 object-cover" onerror="handleAssetFallback(this, 'https://alitsfa247.github.io/scholars-feat-academy/icon-ig.png', 'svg-ig')" />
+                <svg id="svg-ig" class="hidden w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg>
+              </a>
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/company/scholars-feat-academy/posts/?feedView=all" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" class="w-11 h-11 rounded-full overflow-hidden flex items-center justify-center bg-[#0A66C2] text-white shadow-sm hover:scale-105 transition">
+                <img src="icon-li.png" alt="LinkedIn" class="w-11 h-11 object-cover" onerror="handleAssetFallback(this, 'https://alitsfa247.github.io/scholars-feat-academy/icon-li.png', 'svg-li')" />
+                <svg id="svg-li" class="hidden w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+              <!-- YouTube -->
+              <a href="https://www.youtube.com/@scholarsfeatacademy" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube" class="w-11 h-11 rounded-full overflow-hidden flex items-center justify-center bg-[#FF0000] text-white shadow-sm hover:scale-105 transition">
+                <img src="icon-yt.png" alt="YouTube" class="w-11 h-11 object-cover" onerror="handleAssetFallback(this, 'https://alitsfa247.github.io/scholars-feat-academy/icon-yt.png', 'svg-yt')" />
+                <svg id="svg-yt" class="hidden w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+              <!-- Google Maps -->
+              <a href="https://maps.app.goo.gl/voXeBiDjJBAKKcin9" target="_blank" rel="noopener noreferrer" aria-label="Google Maps" title="Google Maps" class="w-11 h-11 rounded-full overflow-hidden flex items-center justify-center bg-[#0284C7] text-white shadow-sm hover:scale-105 transition">
+                <img src="icon-map.png" alt="Google Maps" class="w-11 h-11 object-cover" onerror="handleAssetFallback(this, 'https://alitsfa247.github.io/scholars-feat-academy/icon-map.png', 'svg-map')" />
+                <svg id="svg-map" class="hidden w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Responsive Embedded Google Map -->
+        <div class="lg:col-span-6 bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm min-h-[420px]">
+          <iframe
+            title="The Scholar's Feat Academy Location Map"
+            src="https://maps.google.com/maps?q=31.3787403,73.0687164&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-full min-h-[420px] border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================= -->
+  <!-- INSTITUTIONAL FOOTER                                                    -->
+  <!-- ======================================================================= -->
+  <footer class="bg-navy-deep text-slate-300 py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+        <div>
+          <div class="font-display font-bold text-white text-lg">The Scholar's Feat Academy</div>
+          <div class="text-gold text-[11px] font-bold tracking-widest uppercase mt-0.5">Knowledge is Power &bull; Knowledge is Light</div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-4 text-xs font-nav font-semibold text-slate-300">
+          <a href="#programs" class="hover:text-gold transition">Programs</a>
+          <a href="#test-session" class="hover:text-gold transition">Test Session</a>
+          <a href="#it-courses" class="hover:text-gold transition">IT &amp; Skills</a>
+          <a href="#punjab-board" class="hover:text-gold transition">Punjab Board</a>
+          <a href="#admissions" class="hover:text-gold transition">Admissions</a>
+          <a href="#contact" class="hover:text-gold transition">Contact</a>
+        </div>
+        <div class="text-xs text-slate-400">
+          &copy; 2026 The Scholar's Feat Academy, Faisalabad. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================= -->
+  <!-- OMR BUBBLE SHEET GUIDELINES MODAL                                       -->
+  <!-- ======================================================================= -->
+  <div id="omrModal" class="hidden fixed inset-0 z-[70] bg-navy-deep/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="omrModalTitle">
+    <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="bg-navy text-white px-6 py-4 flex items-center justify-between">
+        <div>
+          <span class="text-gold text-xs font-bold uppercase tracking-widest">BISE Examination Standards</span>
+          <h3 id="omrModalTitle" class="font-display text-xl font-bold">Official OMR Bubble Sheet &amp; Answer Book Guide</h3>
+        </div>
+        <button type="button" onclick="closeOmrModal()" aria-label="Close modal" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white text-lg transition cursor-pointer">
+          &times;
+        </button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-sm text-slate-700 leading-relaxed">
+        <p class="font-semibold text-navy">
+          Follow these official BISE Faisalabad &amp; Punjab Board OMR bubble-sheet standards to ensure 100% accurate optical scanning:
+        </p>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-gold/25 text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+            <span><strong>Blue or Black Ballpoint / Marker Only:</strong> Never use a lead pencil or ink remover. Fill each bubble completely and darkly without crossing outside the circle.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-gold/25 text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+            <span><strong>Roll Number &amp; Paper Code Shading:</strong> Write your 6-digit Roll Number and 4-digit Paper Code in the top boxes first, then carefully shade the exact matching digit below each column.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-gold/25 text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+            <span><strong>No Double Shading or Overwriting:</strong> Shading two bubbles for the same MCQ or using whitener/fluid invalidates that answer automatically during optical scanning.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="w-5 h-5 rounded-full bg-gold/25 text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+            <span><strong>Board Answer-Book Presentation:</strong> Draw neat margin lines, write clear question numbers matching the paper, highlight key headings with a blue cut-marker, and avoid folding the OMR barcode sheet.</span>
+          </li>
+        </ul>
+      </div>
+      <div class="bg-surface px-6 py-4 border-t border-slate-200 flex items-center justify-between gap-3">
+        <a href="https://pectaa.punjab.gov.pk/" target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm font-bold text-royal hover:underline">
+          Open PECTAA Syllabus &amp; Pairing Schemes &rarr;
+        </a>
+        <button type="button" onclick="closeOmrModal()" class="px-5 py-2 rounded-xl bg-navy hover:bg-royal text-white font-nav font-semibold text-sm transition cursor-pointer">
+          Close Guide
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- FLOATING ACTION WIDGETS (BOTTOM-LEFT WHATSAPP & BOTTOM-RIGHT TOP)       -->
+  <!-- ======================================================================= -->
+  <a
+    href="https://wa.me/923056480247"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp Us"
+    class="fab-whatsapp group flex items-center gap-2"
+  >
+    <span class="wa-pulse w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-lg shadow-emerald-900/25 transition-transform duration-200 group-hover:scale-105">
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.01c0 1.76.46 3.48 1.33 4.99L2 22l5.15-1.35c1.46.8 3.11 1.22 4.88 1.22 5.52 0 10.01-4.49 10.01-10.01C22.04 6.49 17.55 2 12.031 2zm5.82 14.13c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.05-4.41-5.2-4.61-.15-.2-1.24-1.65-1.24-3.15 0-1.5.78-2.24 1.06-2.54.28-.3.61-.38.81-.38.2 0 .41.01.59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.46.54-.15.15-.31.31-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.08.13.08.73-.17 1.43z"/>
+      </svg>
+    </span>
+    <span class="hidden sm:inline-block opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200 bg-navy text-white text-xs font-nav font-semibold px-3 py-1.5 rounded-lg shadow-md pointer-events-none whitespace-nowrap">
+      WhatsApp Us
+    </span>
+  </a>
+
+  <button
+    id="backToTopBtn"
+    type="button"
+    aria-label="Back to top"
+    class="fab-top opacity-0 pointer-events-none w-12 h-12 rounded-full bg-navy hover:bg-royal text-gold border-2 border-gold shadow-lg flex items-center justify-center transition-all duration-300 cursor-pointer"
+  >
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- ======================================================================= -->
+  <!-- EASY-TO-EDIT SITE_CONFIG & INTERACTIVE SCRIPTS                          -->
+  <!-- ======================================================================= -->
+  <script>
+    /**
+     * =========================================================================
+     * SITE_CONFIG — CENTRAL EDITABLE CONFIGURATION
+     * Edit the Arabic Dua, Director's Message, Allama Iqbal couplet,
+     * Punjab Board Announcements, or PECTAA/BISE links here in seconds.
+     * =========================================================================
+     */
+    const SITE_CONFIG = {
+      whatsappNumber: '923056480247',
+      arabicDua: 'رَبِّ زِدْنِي عِلْمًا',
+
+      itCoursesNoticeHtml: '<strong class="text-navy">Flexible Learning Mode (Online &amp; On-Campus):</strong> Inquire via WhatsApp or the form below so our academic desk can advise the most feasible schedule (Live Online or On-Campus Physical batch) based on enrollment and convenience.',
+
+      directorMessage: {
+        quote: '“Education is not merely the pursuit of academic distinction; it is the noble endeavor of shaping character, nurturing humanity, and preparing principled individuals for life.”',
+        paragraph1: 'At The Scholar’s Feat Academy, we firmly believe that true education transcends textbooks, grades, and examinations. Through structured mentorship and a disciplined learning environment, we strive to cultivate independent thinkers grounded in strong moral values, integrity, creativity, maturity, humility, and mutual respect.',
+        paragraph2: 'Our enduring vision is to nurture not only academically accomplished scholars, but also compassionate, responsible, and positive human beings who contribute meaningfully to their families, communities, and society at large.',
+        iqbalLine1: 'ہیں لوگ وہی جہاں میں اچھے',
+        iqbalLine2: 'آتے ہیں جو کام دوسروں کے',
+        iqbalCredit: '— علامہ اقبالؔ',
+        name: 'Engr. Hafiz Muhammad Ali',
+        credentials: 'Lecturer, Ph.D. (UAF)',
+        title: "Director, The Scholar's Feat Academy",
+      },
+
+      boardAnnouncements: [
+        {
+          badge: 'PECTAA Official',
+          title: 'Punjab Syllabus, Textbooks, SLO Pairing Schemes & Official Model Papers',
+          actionText: 'Open PECTAA Portal →',
+          href: 'https://pectaa.punjab.gov.pk/',
+          type: 'external',
+          highlight: true,
+        },
+        {
+          badge: 'BISE Faisalabad',
+          title: 'Matriculation (9th & 10th) & Intermediate (11th & 12th) Examination Schedules & Roll Number Slips',
+          actionText: 'Check BISE FSD →',
+          href: 'https://www.bisefsd.edu.pk/',
+          type: 'external',
+        },
+        {
+          badge: 'OMR Guide',
+          title: 'Official BISE Bubble Sheet (Answer Sheet) Filling Instructions & Board Paper Presentation Standards',
+          actionText: 'Open Guidelines →',
+          href: '#omr-modal',
+          type: 'modal',
+        },
+        {
+          badge: 'Academy Notice',
+          title: '6-Phase Comprehensive Grand Revision & Test Session Registrations Now Open for Board Candidates',
+          actionText: 'Register Now →',
+          href: '#admissions',
+          type: 'internal',
+        },
+      ],
+    };
+
+    /**
+     * Multi-level graceful asset fallback:
+     * 1) Try local file -> 2) Try live GitHub Pages URL -> 3) Show clean SVG/text fallback
+     */
+    function handleAssetFallback(imgEl, remoteUrl, fallbackId) {
+      if (!imgEl.dataset.triedRemote) {
+        imgEl.dataset.triedRemote = 'true';
+        imgEl.src = remoteUrl;
+      } else {
+        imgEl.style.display = 'none';
+        const fb = document.getElementById(fallbackId);
+        if (fb) fb.classList.remove('hidden');
+      }
+    }
+
+    // Hydrate Editable Content from SITE_CONFIG
+    function initSiteConfig() {
+      try {
+        const setTxt = (id, text) => {
+          const el = document.getElementById(id);
+          if (el && text) el.textContent = text;
+        };
+
+        setTxt('hero-arabic-dua', SITE_CONFIG.arabicDua);
+
+        const dm = SITE_CONFIG.directorMessage;
+        setTxt('dir-quote', dm.quote);
+        setTxt('dir-p1', dm.paragraph1);
+        setTxt('dir-p2', dm.paragraph2);
+        setTxt('dir-iqbal-1', dm.iqbalLine1);
+        setTxt('dir-iqbal-2', dm.iqbalLine2);
+        setTxt('dir-iqbal-credit', dm.iqbalCredit);
+        setTxt('dir-left-name', dm.name);
+        setTxt('dir-left-cred', dm.credentials);
+        setTxt('dir-left-title', dm.title);
+        setTxt('dir-right-name', dm.name);
+        setTxt('dir-right-cred', dm.credentials);
+        setTxt('dir-right-title', dm.title);
+
+        const itNoticeEl = document.getElementById('itModeNoticeText');
+        if (itNoticeEl && SITE_CONFIG.itCoursesNoticeHtml) {
+          itNoticeEl.innerHTML = SITE_CONFIG.itCoursesNoticeHtml;
+        }
+
+        const listEl = document.getElementById('boardAnnouncementsList');
+        if (listEl && Array.isArray(SITE_CONFIG.boardAnnouncements)) {
+          listEl.innerHTML = SITE_CONFIG.boardAnnouncements.map((item) => {
+            const badgeClass = item.highlight
+              ? 'bg-royal text-white'
+              : 'bg-navy text-gold';
+            const rowBg = item.highlight ? 'bg-royal-soft/45' : 'bg-white';
+
+            let actionEl = '';
+            if (item.type === 'modal') {
+              actionEl = `<button type="button" onclick="openOmrModal()" class="shrink-0 text-xs sm:text-sm font-nav font-bold text-royal hover:text-navy transition cursor-pointer">${item.actionText}</button>`;
+            } else if (item.type === 'external') {
+              actionEl = `<a href="${item.href}" target="_blank" rel="noopener noreferrer" class="shrink-0 text-xs sm:text-sm font-nav font-bold text-royal hover:text-navy transition">${item.actionText}</a>`;
+            } else {
+              actionEl = `<a href="${item.href}" class="shrink-0 text-xs sm:text-sm font-nav font-bold text-royal hover:text-navy transition">${item.actionText}</a>`;
+            }
+
+            return `
+              <div class="${rowBg} px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-surface/70 transition">
+                <div class="flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-4">
+                  <span class="inline-block w-fit shrink-0 text-[11px] font-bold px-2.5 py-1 rounded-md ${badgeClass}">
+                    ${item.badge}
+                  </span>
+                  <span class="text-sm font-semibold text-navy">${item.title}</span>
+                </div>
+                ${actionEl}
+              </div>
+            `;
+          }).join('');
+        }
+      } catch (err) {
+        console.error('SITE_CONFIG init error:', err);
+      }
+    }
+
+    // Dynamic IntersectionObserver Scroll-Spy for Active Nav Highlight
+    const sectionIds = [
+      'home', 'why-us', 'programs', 'test-session',
+      'it-courses', 'punjab-board', 'online-wing',
+      'admissions', 'director', 'contact'
+    ];
+    const desktopLinks = Array.from(document.querySelectorAll('#desktopNav .nav-link'));
+
+    function setActiveNav(id) {
+      desktopLinks.forEach((link) => {
+        if (link.dataset.section === id) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    }
+
+    function initScrollSpy() {
+      const sections = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                setActiveNav(entry.target.id);
+              }
+            });
+          },
+          { rootMargin: '-25% 0px -60% 0px', threshold: 0 }
+        );
+        sections.forEach((sec) => observer.observe(sec));
+      }
+
+      desktopLinks.forEach((link) => {
+        link.addEventListener('click', () => setActiveNav(link.dataset.section));
+      });
+    }
+
+    // Header shadow & Back-to-Top button visibility
+    function handleScrollUI() {
+      const header = document.getElementById('siteHeader');
+      const topBtn = document.getElementById('backToTopBtn');
+      if (window.scrollY > 20) {
+        header.classList.add('shadow-md');
+      } else {
+        header.classList.remove('shadow-md');
+      }
+
+      if (window.scrollY > 300) {
+        topBtn.classList.remove('opacity-0', 'pointer-events-none');
+        topBtn.classList.add('opacity-100');
+      } else {
+        topBtn.classList.add('opacity-0', 'pointer-events-none');
+        topBtn.classList.remove('opacity-100');
+      }
+    }
+
+    // Mobile Menu Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const hidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden');
+      menuIconClose.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(hidden));
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Mode Radio Pill Styling
+    function highlightModePill() {
+      document.querySelectorAll('.mode-pill').forEach((pill) => {
+        const radio = pill.querySelector('input[type="radio"]');
+        if (radio && radio.checked) {
+          pill.classList.remove('border-slate-200', 'bg-surface');
+          pill.classList.add('border-royal', 'bg-royal-soft/60');
+        } else {
+          pill.classList.remove('border-royal', 'bg-royal-soft/60');
+          pill.classList.add('border-slate-200', 'bg-surface');
+        }
+      });
+    }
+
+    // Pre-select Program, Stream & Mode and Scroll to Admissions Form
+    function selectProgramAndScroll(programValue, streamValue, modeValue) {
+      const progEl = document.getElementById('programSelect');
+      const streamEl = document.getElementById('streamSelect');
+      if (progEl && programValue) progEl.value = programValue;
+      if (streamEl && streamValue) streamEl.value = streamValue;
+
+      if (modeValue) {
+        const radios = document.querySelectorAll('input[name="preferredMode"]');
+        radios.forEach((r) => {
+          if (r.value === modeValue) r.checked = true;
+        });
+        highlightModePill();
+      }
+
+      const target = document.getElementById('admissions');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // Admission Form -> Structured WhatsApp Inquiry
+    const admissionForm = document.getElementById('admissionForm');
+    const formConfirmation = document.getElementById('formConfirmation');
+    const manualWhatsAppLink = document.getElementById('manualWhatsAppLink');
+
+    admissionForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      try {
+        const studentName = document.getElementById('studentName').value.trim();
+        const parentPhone = document.getElementById('parentPhone').value.trim();
+        const program = document.getElementById('programSelect').value;
+        const stream = document.getElementById('streamSelect').value;
+        const mode = document.querySelector('input[name="preferredMode"]:checked')?.value || 'Evening Physical Session (On-Campus)';
+        const optionalMsg = document.getElementById('optionalMsg').value.trim();
+
+        const lines = [
+          "Assalam-o-Alaikum! I would like to submit an inquiry for The Scholar's Feat Academy:",
+          '',
+          `*Student Name:* ${studentName}`,
+          `*Parent / Guardian Phone:* ${parentPhone}`,
+          `*Program / Course:* ${program}`,
+          `*Stream / Track:* ${stream}`,
+          `*Preferred Mode:* ${mode}`,
+        ];
+        if (optionalMsg) lines.push(`*Message:* ${optionalMsg}`);
+
+        const waUrl = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+        manualWhatsAppLink.href = waUrl;
+        formConfirmation.classList.remove('hidden');
+        formConfirmation.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      } catch (err) {
+        console.error('WhatsApp submission error:', err);
+      }
+    });
+
+    // OMR Modal Controls
+    const omrModal = document.getElementById('omrModal');
+    function openOmrModal() {
+      omrModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeOmrModal() {
+      omrModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    omrModal.addEventListener('click', (e) => {
+      if (e.target === omrModal) closeOmrModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !omrModal.classList.contains('hidden')) closeOmrModal();
+    });
+
+    // Back to Top Click
+    document.getElementById('backToTopBtn').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Initialize on DOM Load
+    window.addEventListener('DOMContentLoaded', () => {
+      initSiteConfig();
+      initScrollSpy();
+      handleScrollUI();
+    });
+    window.addEventListener('scroll', handleScrollUI, { passive: true });
+  </script>
+</body>
+</html>
